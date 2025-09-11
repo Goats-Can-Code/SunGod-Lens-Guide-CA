@@ -158,3 +158,5 @@ Styling: Tailwind utilities + BEM hooks for future theming/tests.
 
 
 
+© SunGod assets & brand. Scene images are served from DatoCMS as provided in the task brief.
+This repo is for assessment/demo purposes only.
